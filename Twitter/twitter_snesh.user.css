@@ -936,7 +936,7 @@ box-shadow: inset 0px 2px 0px 0px #00000020, inset 0px 2px 8px 0px #00000040 !im
           box-shadow: 0px 2px 0px 0px #FFFFFF0f, 
               0px 2px 8px 0px #00000040,
               inset 0px 8px 8px 0px #FFFFFF07 !important;
-  outline: 1px solid #ffffff10 !important;
+
   outline-offset: -1px !important;
   background-color: transparent !important;
   }
@@ -1048,130 +1048,28 @@ box-shadow: inset 0px 2px 0px 0px #00000020, inset 0px 2px 8px 0px #00000040 !im
 /*!SECTION [SNESHLIB - End]*/
 
 
-
-
-
-div.r-f8sm7e:nth-child(5) when (@darkmode =1){
-    @darkOverlay();
-    border-radius: 12px !important;
+/* --------------------------------------------------------------------------
+   TRANSPARENCY
+   Everything on the new site paints var(--x-bg-primary/secondary) and the
+   root canvas is forced to #000. Kill both so the desktop shows through.
+   -------------------------------------------------------------------------- */
+:root[data-theme="dark"],
+[data-theme="dark"],
+.dark-theme {
+    --x-bg-primary:   transparent !important;
+    --x-bg-secondary: transparent !important;
 }
 
-button:hover {
-    @elevated();
-}
-.css-175oi2r.r-6koalj.r-eqz5dr.r-16y2uox.r-1habvwh.r-cnw61z.r-13qz1uu.r-1ny4l3l.r-1loqt21:hover, 
-[data-testid="trend"]:hover, 
-[data-testid="UserCell"]:hover, 
-.css-175oi2r.r-6koalj.r-eqz5dr.r-16y2uox.r-1habvwh.r-13qz1uu.r-1mkv55d.r-1ny4l3l.r-1loqt21:hover {
-    @elevated();
-    
-    border-radius: 12px !important;
-}
-.r-37j5jr{
-    font-family: 'Monaspace Argon' !important;
-}
-article:hover, 
-.css-175oi2r.r-xoduu5.r-xyw6el.r-13qz1uu.r-1e084wi{
-    @deep();
-    transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+:root,
+:root[data-theme="dark"],
+html body {
+    background: transparent !important;
+    background-color: #00000000 !important;
+    border: none !important;
 }
 
-.css-175oi2r.r-sdzlij.r-1phboty.r-rs99b7.r-lrvibr.r-15ysp7h.r-4wgw6l.r-3pj75a.r-1loqt21.r-o7ynqc.r-6416eg.r-1ny4l3l, 
-.css-146c3p1.r-bcqeeo.r-qvutc0.r-37j5jr.r-q4m81j.r-a023e6.r-rjixqe.r-b88u0q.r-1awozwy.r-6koalj.r-18u37iz.r-16y2uox.r-1777fci {
-    color: @creamColor !important;
-}
-
-.css-175oi2r.r-1awozwy.r-6koalj.r-eqz5dr.r-16y2uox.r-1h3ijdo.r-1777fci.r-s8bhmr.r-3pj75a.r-o7ynqc.r-6416eg.r-1ny4l3l.r-1loqt21[aria-selected="true"] {
-    @deep();
-}
-
-.css-175oi2r.r-1awozwy.r-6koalj.r-eqz5dr.r-16y2uox.r-1h3ijdo.r-1777fci.r-s8bhmr.r-3pj75a.r-o7ynqc.r-6416eg.r-1ny4l3l.r-1loqt21[aria-selected="false"] {
-    @elevated();
-}
-
-/* Fuck this shit */ 
-
-[aria-label="Grok"], 
-[data-testid="GrokDrawerHeader"], 
-[aria-label="Abonnez‑vous à Premium"], 
-[aria-label="Subscribe to Premium"], 
-[data-testid="super-upsell-UpsellCardRenderProperties"] {
-    display: none !important;
-}
-
-[data-testid="Dropdown"]{
-@newBackdrop();
-@deep();
-}
-
-[role="listbox"], 
-[data-testid="hoverCardParent"], 
-[aria-modal="true"]{
-@newBackdrop();
-border-radius: 14px !important;
-}
-
-/* Hide the original SVG */
-[aria-label="X"] {
-display: none !important;
-}
-
-
-[aria-label="X"] {
-position: relative !important;
-}
-
-/* Add background image using :before */
-[aria-label="X"]::before {
-content: " ";  /* Required for pseudo-elements */
-display: block !important;
-width: 24px !important;   /* Set appropriate width */
-height: 24px !important;  /* Set appropriate height */
-background-image: url('https://github.com/senshastic/sneshGPT/blob/main/assets/Hap.png?raw=true') !important;
-background-size: contain !important;
-background-repeat: no-repeat !important;
-background-position: center !important;
-position: absolute;  /* Ensures it overlays correctly */
-z-index: 9999 !important;
-}
-
-[aria-label="X"]::after {
-content: " ";  /* Required for pseudo-elements */
-display: block !important;
-width: 24px !important;   /* Set appropriate width */
-height: 24px !important;  /* Set appropriate height */
-background-image: url('https://github.com/senshastic/sneshGPT/blob/main/assets/Hap.png?raw=true') !important;
-background-size: contain !important;
-background-repeat: no-repeat !important;
-background-position: center !important;
-position: absolute;  /* Ensures it overlays correctly */
-z-index: 9999 !important;
-}
-[aria-label="X"] {
-    display: block;
-    background-image: @hap !important;
-
-    }
-
-body,
-.r-kemksi,
-.r-5zmot,
-.css-175oi2r {
-background-color: #00000000 !important;
-border: none !important;
-}
-
-[data-testid="Dropdown"] {
-background-color: #000 !important;
-}
-
-
-[aria-label="New posts are available. Push the period key to go to the them."]{
-@newBackdrop();
-}
-
-
-#react-root::before {
+/* was #react-root::before (#react-root no longer exists) */
+body::before {
 	content: "" !important;
 	background: @alu;
 	background-attachment: fixed;
@@ -1184,66 +1082,186 @@ background-color: #000 !important;
 	pointer-events: none !important;
 	z-index: -1 !important;
 	opacity: 0.45 !important;
-
 }
 
-.r-11d23sj > div:nth-child(1){
-        background: black !important;
+
+/* --------------------------------------------------------------------------
+   YOUR ORIGINAL RULES
+   -------------------------------------------------------------------------- */
+button:hover {
+    @elevated();
 }
 
-div.r-hdaws3:nth-child(1){
-background: black !important;
+/* was the long .css-175oi2r... nav-link selectors, trend, UserCell */
+nav a[aria-label]:hover,
+aside div[role="link"]:hover {
+    @elevated();
+    border-radius: 12px !important;
 }
 
-.r-11d23sj > div:nth-child(1) > div:nth-child(1) > div:nth-child(1) > div:nth-child(3) > div:nth-child(1), 
-.r-16d909q > div:nth-child(1) {
-    background: @creamColor !important; 
+/* was .r-37j5jr */
+body {
+    font-family: 'Monaspace Argon' !important;
 }
 
-.r-pm9dpa{
+li[data-index]:hover {
+    @deep();
+    transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* was the .r-1loqt21[aria-selected] tab selectors */
+[role="tab"][aria-selected="true"] {
+    @deep();
+}
+[role="tab"][aria-selected="false"] {
+    @elevated();
+}
+
+/* Fuck this shit */
+[aria-label="Grok"],
+[data-testid="GrokDrawerHeader"],
+[aria-label="Abonnez‑vous à Premium"],
+[aria-label="Subscribe to Premium"],
+[data-testid="super-upsell-UpsellCardRenderProperties"],
+aside section.overflow-hidden:nth-child(2) {
+    display: none !important;
+}
+
+/* was [data-testid="Dropdown"] — menus are role="menu" now */
+[data-testid="Dropdown"],
+[role="menu"] {
     @newBackdrop();
+    @deep();
 }
 
-.r-1gkfh8e, .r-1472mwg > g > path {
-    color: @creamColor !important;
+[role="listbox"],
+[data-testid="hoverCardParent"],
+[aria-modal="true"] {
+    @newBackdrop();
+    border-radius: 14px !important;
 }
 
-.r-1igl3o0 > div > div > div > div > a > div > div {
-    color: @creamColor !important;
+/* Logo */
+[aria-label="X"] svg {
+    display: none !important;
+}
+[aria-label="X"] {
+    position: relative !important;
+    display: block;
+    background-image: @hap !important;
+}
+[aria-label="X"]::before {
+    content: " ";
+    display: block !important;
+    width: 24px !important;
+    height: 24px !important;
+    background-image: @hap !important;
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    position: absolute;
+    z-index: 9999 !important;
 }
 
-[data-testid="sidebarColumn"]{
-
-    position: fixed !important;
-    right: 0 !important;
+[data-testid="conversation"]:hover {
+    @deep();
 }
 
-div.r-aqfbo4:nth-child(2) > div:nth-child(1) > div:nth-child(2){
-    top: 0px !important;
-}
-
-html body div#react-root div.css-175oi2r.r-13awgt0.r-12vffkv div.css-175oi2r.r-13awgt0.r-12vffkv div.css-175oi2r.r-1f2l425.r-13qz1uu.r-417010.r-18u37iz main.css-175oi2r.r-16y2uox.r-1wbh5a2.r-1habvwh div.css-175oi2r.r-150rngu.r-16y2uox.r-1wbh5a2.r-1obr2lp div.css-175oi2r.r-aqfbo4.r-16y2uox div.css-175oi2r.r-1oszu61.r-1niwhzg.r-18u37iz.r-16y2uox.r-2llsf.r-13qz1uu.r-1wtj0ep div.css-175oi2r.r-aqfbo4.r-1l8l4mf.r-1jocfgc.r-1udh08x div.css-175oi2r.r-1pi2tsx div.css-175oi2r{
-    margin-top: 0px !important;
-}
-
-.r-1ifxtd0{
-margin-bottom: 0px !important;
-}
-
-.r-10m9thr:not(div.r-lzsi8w){
-    @darkOverlay();
-}
-
-[data-testid="conversation"]:hover{
-@deep();
-}
-
-[data-testid="DMDrawer"]{
+[data-testid="DMDrawer"] {
     @newBackdrop();
     border-radius: 12px !important;
 }
 
+/* was [data-testid="SideNav_NewTweet_Button"] */
+#sidebar-compose-post {
+    background-color: transparent !important;
+}
 
+.bg-modal {
+     background:
+        linear-gradient(160deg,
+            rgba(255, 255, 255, 0.09) 0%,
+            rgba(255, 255, 255, 0.025) 35%,
+            rgba(255, 255, 255, 0) 60%),
+        radial-gradient(120% 80% at 0% 0%,
+            fade(@creamColor, 10%) 0%,
+            transparent 55%),
+        rgba(26, 22, 30, 0.55) !important;
+    backdrop-filter: blur(28px) saturate(160%) brightness(0.9) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(160%) brightness(0.9) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-top-color: rgba(255, 255, 255, 0.18) !important;
+    border-radius: 16px !important;
+    box-shadow:
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.06),
+        0 0 0 1px rgba(0, 0, 0, 0.25),
+        0 8px 16px -8px rgba(0, 0, 0, 0.40),
+        0 24px 48px -12px rgba(0, 0, 0, 0.55) !important;
+    overflow: hidden;
+}
+
+.bg-\(--x-modal-bg\), .before\:bg-\(--x-modal-bg\)::before {
+background: transparent !important;
+}
+
+.\[--x-modal-bg\:var\(--x-bg-modal\)\]{
+     background:
+        linear-gradient(160deg,
+            rgba(255, 255, 255, 0.09) 0%,
+            rgba(255, 255, 255, 0.025) 35%,
+            rgba(255, 255, 255, 0) 60%),
+        radial-gradient(120% 80% at 0% 0%,
+            fade(@creamColor, 10%) 0%,
+            transparent 55%),
+        rgba(26, 22, 30, 0.55) !important;
+    backdrop-filter: blur(28px) saturate(160%) brightness(0.9) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(160%) brightness(0.9) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-top-color: rgba(255, 255, 255, 0.18) !important;
+    border-radius: 16px !important;
+    box-shadow:
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.06),
+        0 0 0 1px rgba(0, 0, 0, 0.25),
+        0 8px 16px -8px rgba(0, 0, 0, 0.40),
+        0 24px 48px -12px rgba(0, 0, 0, 0.55) !important;
+    overflow: hidden;
+}
+
+.text-inverted, .text-inverted\/70, .text-brand{
+  color: @creamColor;
+}
+
+.bg-btn-brand, .bg-btn-brand\/5 {
+ background:
+        linear-gradient(160deg,
+            rgba(255, 255, 255, 0.09) 0%,
+            rgba(255, 255, 255, 0.025) 35%,
+            rgba(255, 255, 255, 0) 60%),
+        radial-gradient(120% 80% at 0% 0%,
+            fade(@creamColor, 10%) 0%,
+            transparent 55%),
+        rgba(26, 22, 30, 0.55) !important;
+    backdrop-filter: blur(28px) saturate(160%) brightness(0.9) !important;
+    -webkit-backdrop-filter: blur(28px) saturate(160%) brightness(0.9) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-top-color: rgba(255, 255, 255, 0.18) !important;
+    border-radius: 16px !important;
+    box-shadow:
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.06),
+        0 0 0 1px rgba(0, 0, 0, 0.25),
+        0 8px 16px -8px rgba(0, 0, 0, 0.40),
+        0 24px 48px -12px rgba(0, 0, 0, 0.55) !important;
+    overflow: hidden;
+}
+
+.border-\(--x-btn-brand\), .border-divider, .border-normal{
+  border-color: transparent;
+}
+
+.bg-btn-primary {
+  background-color: transparent;
 }
 
 
+
+}
