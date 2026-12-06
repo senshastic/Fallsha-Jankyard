@@ -1262,7 +1262,7 @@ background: transparent !important;
   background-color: transparent;
 }
 
-.border-b-\[0\.5px\]{
+.border-b-\[0\.5px\], div.z-30:nth-child(1){
     background:
         linear-gradient(160deg,
             rgba(255, 255, 255, 0.09) 0%,
@@ -1274,6 +1274,9 @@ background: transparent !important;
         rgba(26, 22, 30, 0.25) !important;
     backdrop-filter: blur(28px) saturate(160%) brightness(0.9) !important;
     -webkit-backdrop-filter: blur(28px) saturate(160%) brightness(0.9) !important;
+}
+button[aria-label="Explain this post"]{
+    display: none !important;
 }
 
 }
